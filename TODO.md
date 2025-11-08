@@ -1,0 +1,2 @@
+- [ ] Update getTasks function in task-app/src/controllers/taskcontroller.ts by replacing the try block with the new code that adds filtering and pagination
+- [ ] Update router.get("/", getTasks); in task-app/src/routes/taskRoutes.ts to include validateQuery(taskQuerySchema) and update the Swagger documentation with query parameters
